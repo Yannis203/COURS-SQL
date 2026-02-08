@@ -1,0 +1,32 @@
+SQL, c’est quoi exactement ?
+
+SQL signifie Structured Query Language.
+Traduction pro : langage de requêtes structurées.
+
+👉 C’est le langage qu’on utilise pour parler aux bases de données.
+
+Pas pour faire des boutons.
+Pas pour dessiner un site.
+Mais pour stocker, organiser, retrouver et manipuler des données.
+
+À quoi sert SQL dans la vraie vie ?
+
+Imagine une base de données comme un immense classeur intelligent 📂 :
+
+des feuilles → tables
+
+des colonnes → champs
+
+des lignes → enregistrements
+
+SQL, c’est la langue que tu utilises pour dire à ce classeur :
+
+« Donne-moi tous les utilisateurs »
+
+« Ajoute un nouvel étudiant »
+
+« Modifie le prix de ce produit »
+
+« Supprime cette réservation »
+
+« Montre-moi les clients qui ont réservé aujourd’hui »
